@@ -2,3 +2,4 @@
 | ---- | ------- | ------- | ----------- |
 | kick_enemies | true/false | true | Whether or not enemies will be attacked by trying to walk into them with wasd |
 | kick_doors | true/false | true | Whether or not doors will be opened by trying to walk into them with wasd |
+| difficulty | normal/easy | normal | Too complicated to go into here but the names tell you enough |
